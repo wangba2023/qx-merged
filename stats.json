@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01 00:15",
+  "updated": "2027-01-01 07:57",
   "sources": 34,
   "sources_ok": 34,
   "failed": [],
   "collapsed": 113590,
   "files": {
     "qx-reject.list": {
-      "rules": 428788,
-      "bytes": 16374648
+      "rules": 428916,
+      "bytes": 16379743
     },
     "qx-direct.list": {
       "rules": 23213,
@@ -18,9 +18,9 @@
       "bytes": 1294
     }
   },
-  "rules": 452032,
+  "rules": 452160,
   "per_source": {
-    "广告终结者": 233873,
+    "广告终结者": 234035,
     "番茄": 55,
     "BanEasyList": 44163,
     "BanEasyListChina": 5576,
@@ -34,7 +34,7 @@
     "scomper-reject": 3225,
     "AdReject": 8237,
     "Hijacking": 221,
-    "skk-domainset": 156585,
+    "skk-domainset": 156730,
     "skk-ip": 765,
     "skk-drop": 28,
     "skk-no-drop": 43,
