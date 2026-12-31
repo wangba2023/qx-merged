@@ -1,0 +1,50 @@
+name: 每日清单更新
+
+on:
+  schedule:
+    - cron: "0 19 * * *"      # UTC 19:00 = 北京时间 03:00
+  workflow_dispatch:
+  push:
+    paths:
+      - "build.py"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: qx-merged-write
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 抓取并合并去重
+        run: python3 build.py
+      - name: 自检
+        run: |
+          for f in qx-reject.list qx-direct.list qx-proxy.list; do
+            echo "$f: $(grep -vcE '^\s*(#|$)' $f) 条"
+          done
+          test "$(grep -vcE '^\s*(#|$)' qx-reject.list)" -gt 100000 || { echo "reject 条数异常"; exit 1; }
+          test "$(grep -vcE '^\s*(#|$)' qx-direct.list)" -gt 1000 || { echo "direct 条数异常"; exit 1; }
+          grep -q "^host, microapp.bytedance.com, direct" qx-direct.list || { echo "业务保护丢失"; exit 1; }
+          ! grep -q ", reject$" qx-direct.list || { echo "direct 混入 reject"; exit 1; }
+          n=$(cat qx-reject.list qx-direct.list qx-proxy.list | grep -vE '^\s*(#|$)' | awk -F', ' '{print $2}' | sort | uniq -d | wc -l)
+          echo "跨文件重复域名：$n"
+          test "$n" -eq 0 || { echo "存在跨文件重复"; exit 1; }
+      - name: 提交
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add qx-reject.list qx-direct.list qx-proxy.list stats.json
+          if git diff --cached --quiet; then echo "无变化"; else
+            git commit -m "chore: 更新三份清单（$(date -u -d '+8 hour' +%Y-%m-%d)）"
+            git push
+          fi

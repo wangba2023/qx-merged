@@ -1,0 +1,58 @@
+{
+  "updated": "2027-01-01 00:14",
+  "sources": 34,
+  "sources_ok": 34,
+  "failed": [],
+  "collapsed": 113590,
+  "files": {
+    "qx-reject.list": {
+      "rules": 428788,
+      "bytes": 16374648
+    },
+    "qx-direct.list": {
+      "rules": 23213,
+      "bytes": 1022765
+    },
+    "qx-proxy.list": {
+      "rules": 31,
+      "bytes": 1294
+    }
+  },
+  "rules": 452032,
+  "per_source": {
+    "广告终结者": 233873,
+    "番茄": 55,
+    "BanEasyList": 44163,
+    "BanEasyListChina": 5576,
+    "BanProgramAD": 1010,
+    "ad-domains": 423,
+    "video-ad": 171,
+    "loyalsoldier-reject": 0,
+    "AdBlock": 8436,
+    "Adblock4limbo": 529,
+    "scomper-adblock": 24,
+    "scomper-reject": 3225,
+    "AdReject": 8237,
+    "Hijacking": 221,
+    "skk-domainset": 156585,
+    "skk-ip": 765,
+    "skk-drop": 28,
+    "skk-no-drop": 43,
+    "skk-nonip": 358,
+    "217heidai": 216774,
+    "AdvertisingTest": 315848,
+    "GOODBYEADS": 121743,
+    "MyBlockAds": 193,
+    "毒奶新版": 529,
+    "AD_Block": 43641,
+    "广告拦截": 839,
+    "NobyDa-AdRule": 8640,
+    "运营劫持": 90,
+    "隐私保护": 90,
+    "GitHub": 31,
+    "微信": 40,
+    "抖音": 15,
+    "ChinaIPs": 19619,
+    "China": 3719
+  }
+}
