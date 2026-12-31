@@ -1,6 +1,6 @@
 #!name=qx 清单 · 拒绝
 #!desc=广告/运营劫持/隐私追踪
-# 更新时间：2027-01-01 00:14 (UTC+8)
+# 更新时间：2027-01-01 00:15 (UTC+8)
 # 共 428788 条；策略 reject，可单独作为 filter_remote 引用
 host, 0-02.net, reject
 host, 0.0.0.1, reject

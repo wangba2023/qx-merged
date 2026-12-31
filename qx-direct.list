@@ -1,6 +1,6 @@
 #!name=qx 清单 · 直连
 #!desc=中国 IP/微信/抖音 + 业务保护
-# 更新时间：2027-01-01 00:14 (UTC+8)
+# 更新时间：2027-01-01 00:15 (UTC+8)
 # 共 23213 条；策略 direct，可单独作为 filter_remote 引用
 host, api3-normal-c.amemv.com, direct
 host, imapi2.snssdk.com, direct
