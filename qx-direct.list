@@ -1,7 +1,7 @@
 #!name=qx 清单 · 直连
 #!desc=中国 IP/微信/抖音 + 业务保护
-# 更新时间：2027-01-01 07:57 (UTC+8)
-# 共 23213 条；策略 direct，可单独作为 filter_remote 引用
+# 更新时间：2027-01-02 08:24 (UTC+8)
+# 共 23200 条；策略 direct，可单独作为 filter_remote 引用
 host, api3-normal-c.amemv.com, direct
 host, imapi2.snssdk.com, direct
 host, lf26-open-ma-pkg-sign.bytemastatic.com, direct
@@ -173,7 +173,6 @@ host-suffix, 360jie.com, direct
 host-suffix, 360jinrong.net, direct
 host-suffix, 360jq.com, direct
 host-suffix, 360kan.com, direct
-host-suffix, 360kuai.com, direct
 host-suffix, 360safe.com, direct
 host-suffix, 360shouji.com, direct
 host-suffix, 360taojin.com, direct
@@ -297,7 +296,6 @@ host-suffix, 75team.com, direct
 host-suffix, 7down.com, direct
 host-suffix, 7fresh.com, direct
 host-suffix, 7k7k.com, direct
-host-suffix, 7moor.com, direct
 host-suffix, 7po.com, direct
 host-suffix, 7x24cc.com, direct
 host-suffix, 7xdown.com, direct
@@ -307,7 +305,6 @@ host-suffix, 8264.com, direct
 host-suffix, 84399.com, direct
 host-suffix, 8686c.com, direct
 host-suffix, 885.com, direct
-host-suffix, 88cdn.com, direct
 host-suffix, 8btc.com, direct
 host-suffix, 900.la, direct
 host-suffix, 91.com, direct
@@ -1209,7 +1206,6 @@ host-suffix, dreamcast.hk, direct
 host-suffix, dreams-travel.com, direct
 host-suffix, drivergenius.com, direct
 host-suffix, dtstatic.com, direct
-host-suffix, duba.net, direct
 host-suffix, dui.ai, direct
 host-suffix, duiopen.com, direct
 host-suffix, duitang.com, direct
@@ -1401,7 +1397,6 @@ host-suffix, ganji.com, direct
 host-suffix, ganjistatic1.com, direct
 host-suffix, gaode.com, direct
 host-suffix, gaodun.com, direct
-host-suffix, gaoshouyou.com, direct
 host-suffix, gaoxiaojob.com, direct
 host-suffix, garmin.com, direct
 host-suffix, gazellegames.net, direct
@@ -1604,7 +1599,6 @@ host-suffix, huaweicloud-dns.org, direct
 host-suffix, huaweicloud-smn.com, direct
 host-suffix, huaweicloud-smn.net, direct
 host-suffix, huaweicloud.com, direct
-host-suffix, huaweicloudapis.com, direct
 host-suffix, huaweicloudlive.com, direct
 host-suffix, huaweiief.com, direct
 host-suffix, huaweimarketplace.com, direct
@@ -2419,7 +2413,6 @@ host-suffix, oneplus.net, direct
 host-suffix, oneplusbbs.com, direct
 host-suffix, onexmail.com, direct
 host-suffix, oneyac.com, direct
-host-suffix, onlinedown.net, direct
 host-suffix, onlinesjtu.com, direct
 host-suffix, onlylady.com, direct
 host-suffix, opdown.com, direct
@@ -2444,7 +2437,6 @@ host-suffix, osapublishing.org, direct
 host-suffix, oschina.net, direct
 host-suffix, ottcn.com, direct
 host-suffix, oup.com, direct
-host-suffix, oupeng.com, direct
 host-suffix, ourbits.club, direct
 host-suffix, ourdvs.com, direct
 host-suffix, ourdvsss.com, direct
@@ -2859,7 +2851,6 @@ host-suffix, takungpao.com, direct
 host-suffix, tamaegis.com, direct
 host-suffix, tandfonline.com, direct
 host-suffix, tangeche.com, direct
-host-suffix, tao123.com, direct
 host-suffix, taobao.com, direct
 host-suffix, taobao.org, direct
 host-suffix, taobaocdn.com, direct
@@ -3000,7 +2991,6 @@ host-suffix, tmtsmartrun.com, direct
 host-suffix, tmzvps.com, direct
 host-suffix, tobosu.com, direct
 host-suffix, tom.com, direct
-host-suffix, tongdun.net, direct
 host-suffix, tongtaiamc.com, direct
 host-suffix, tongxianghuicn.com, direct
 host-suffix, tools.team, direct
@@ -3122,7 +3112,6 @@ host-suffix, uslk.net, direct
 host-suffix, uucl.vip, direct
 host-suffix, uuu9.com, direct
 host-suffix, uxengine.net, direct
-host-suffix, uzzf.com, direct
 host-suffix, v-56.com, direct
 host-suffix, v5875.com, direct
 host-suffix, value500.com, direct
@@ -3296,7 +3285,6 @@ host-suffix, xiami.fm, direct
 host-suffix, xiami.net, direct
 host-suffix, xianfae.com, direct
 host-suffix, xianjiqun.com, direct
-host-suffix, xiaobaixitong.com, direct
 host-suffix, xiaodutv.com, direct
 host-suffix, xiaoe-tech.com, direct
 host-suffix, xiaogouh5.com, direct
@@ -3469,7 +3457,6 @@ host-suffix, yunjiasu-cdn.net, direct
 host-suffix, yunjitele.com, direct
 host-suffix, yunkanpan.com, direct
 host-suffix, yunos-inc.com, direct
-host-suffix, yunos.com, direct
 host-suffix, yunpan.com, direct
 host-suffix, yunqishi.net, direct
 host-suffix, yunxiao.com, direct
